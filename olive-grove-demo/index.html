@@ -1,24 +1,118 @@
 <!doctype html>
-<html lang="en-GB">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>Olive Grove · Website Preview</title>
-<style>
-body{margin:0;min-height:100vh;display:grid;place-items:center;background:#20271c;color:#20271c;font:1rem/1.55 system-ui,sans-serif}
-main{max-width:28rem;margin:1rem;padding:clamp(1.5rem,6vw,3rem);background:#f4f0e5}
-h1{font:normal 2.45rem/1.05 Georgia,serif;margin:0 0 1.2rem}
-a{display:inline-block;border-radius:2rem;padding:.65rem 1.2rem;background:#4d5b3a;color:white}
-</style>
-<main>
- <h1>Olive Grove preview</h1>
- <p>The full site is still under construction. In the meantime, you can explore the preview with the password <strong>123@Pass</strong>.</p>
- <a href="https://olive-grove-review.airesearchlabagi.chatgpt.site/">Open preview</a>
-</main>
+<html lang="en-GB" data-review-locked>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#202b1d">
+  <title>Bookkeeping & Admin in Bridgwater | Olive Grove Business Support</title>
+  <meta name="description" content="Personal bookkeeping and business admin support for sole traders and small businesses in Bridgwater, Somerset and remotely across the UK.">
+  <link rel="icon" href="media-olive-mark.webp" type="image/webp">
+  <link rel="stylesheet" href="site.css?v=illustrations">
+  <script>
+    if (document.referrer && new URL(document.referrer).origin === location.origin) {
+      const root = document.documentElement;
+      root.classList.add('page-arrival');
+      addEventListener('pagereveal', event => {
+        root.classList.toggle('page-arrival', !event.viewTransition);
+        event.viewTransition?.ready.catch(() => root.classList.add('page-arrival'));
+      });
+    }
+  </script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Olive Grove Business Support","url":"https://www.olivegrovebusiness.com/","founder":{"@type":"Person","name":"Jo Richardson"},"areaServed":[{"@type":"City","name":"Bridgwater"},{"@type":"AdministrativeArea","name":"Somerset"},{"@type":"Country","name":"United Kingdom"}]}</script>
+  <script defer src="site.js?v=illustrations"></script>
+
 <script>
-const upstream = new URL(document.querySelector('main a').href);
-upstream.search = location.search;
-upstream.hash = location.hash;
-location.replace(upstream.href);
+  try {
+    if (sessionStorage.getItem('olive-grove-review-open') === 'yes') {
+      document.documentElement.removeAttribute('data-review-locked');
+    }
+  } catch {}
 </script>
+<style>#demo-lock { display:none; }
+html[data-review-locked] body > :not(#demo-lock) { display:none !important; }
+html[data-review-locked] #demo-lock {
+  --review-olive:#20271c; --review-moss:#4d5b3a; --review-paper:#f4f0e5; --review-light:#e4ecc4;
+  display:grid; place-items:center; min-height:100vh; min-height:100svh; padding:clamp(16px,5vw,72px);
+  background:var(--review-olive); color:var(--review-olive); font:1rem/1.55 system-ui,sans-serif;
+}
+#demo-lock * { box-sizing:border-box; }
+#demo-lock .review-card { width:min(100%,850px); display:grid; grid-template-columns:.78fr 1fr; overflow:hidden; background:var(--review-paper); box-shadow:0 24px 80px #11160f60; }
+#demo-lock .review-brand { min-height:100%; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; padding:34px 22px; text-align:center; background:var(--review-moss); color:var(--review-light); }
+#demo-lock .review-brand img { width:112px; height:112px; border-radius:50%; background:var(--review-paper); padding:8px; }
+#demo-lock .review-brand strong { font:normal 2rem/1.02 Georgia,serif; }
+#demo-lock .review-brand span { font-size:.75rem; letter-spacing:.13em; text-transform:uppercase; }
+#demo-lock .review-content { padding:clamp(24px,5vw,56px); }
+#demo-lock p { margin:0 0 20px; color:inherit; }
+#demo-lock .review-eyebrow { margin:0; color:var(--review-moss); font-size:.8rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; }
+#demo-lock h1 { margin:10px 0 14px; font:normal clamp(2.55rem,6vw,4.35rem)/1.01 Georgia,serif; letter-spacing:-.065em; text-wrap:wrap; }
+#demo-lock h1 em { color:var(--review-moss); }
+#demo-lock form { display:grid; gap:8px; }
+#demo-lock label { font-size:.9rem; font-weight:700; }
+#demo-lock input, #demo-lock button { min-height:46px; font:inherit; }
+#demo-lock input { width:100%; border:1px solid #a5ae91; padding:10px 12px; border-radius:5px; background:#fffdf6; color:var(--review-olive); }
+#demo-lock button { width:fit-content; padding:10px 22px; margin-top:6px; border:1px solid var(--review-olive); border-radius:999px; background:var(--review-olive); color:var(--review-light); font-weight:650; cursor:pointer; }
+#demo-lock button:hover { background:var(--review-moss); }
+#demo-lock :focus-visible { outline:2px solid #7c563b; outline-offset:3px; }
+#demo-lock .review-error { color:#853d2e; margin:5px 0 0; font-size:.92rem; }
+@media (max-width:640px) {
+  #demo-lock .review-card { max-width:450px; grid-template-columns:1fr; }
+  #demo-lock .review-brand { min-height:0; padding:24px 16px; }
+  #demo-lock .review-brand img { width:64px; height:64px; }
+  #demo-lock .review-brand strong { font-size:1.63rem; }
+}
+</style>
+<script defer src="review.js"></script>
+</head>
+<body id="top" class="page-home">
+  <section id="demo-lock" aria-label="Olive Grove website preview">
+    <div class="review-card">
+      <div class="review-brand"><img src="media-olive-mark.webp" width="112" height="112" alt=""><strong>Olive Grove</strong><span>Business Support</span></div>
+      <div class="review-content">
+        <p class="review-eyebrow">Olive Grove website</p>
+        <h1>A private <em>preview.</em></h1>
+        <p>The full site is still under construction. In the meantime, you can explore the preview with the password <strong data-review-password>123@Pass</strong>.</p>
+        <form id="review-form">
+          <label for="review-password">Preview password</label>
+          <input id="review-password" type="password" required maxlength="120" autocomplete="current-password">
+          <p class="review-error" id="review-error" role="alert" hidden>That password didn’t match. Please try again.</p>
+          <button type="submit" disabled>Open preview</button>
+        </form>
+        <noscript><p>Enable JavaScript to open the preview.</p></noscript>
+      </div>
+    </div>
+  </section>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-top"><div class="masthead wrap">
+    <a class="brand" href="index.html" aria-label="Olive Grove Business Support home"><img src="media-olive-mark.webp" alt="" width="50" height="50"><span><span class="brand-name">Olive Grove</span><span class="brand-detail">Business Support</span></span></a>
+    <nav class="nav" aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="services.html">Services</a><a href="about.html">About</a><a href="the-olive-grove-bulletin.html">Bulletin</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
+    <a class="button button-outline" href="contact.html?mode=book#enquiry">Book a free call<span class="arrow" aria-hidden="true">↗</span></a>
+  </div></header>
+  <main id="main">
+  <section class="home-stage" aria-labelledby="home-title"><div class="wrap home-hero">
+    <div class="hero-scene"><img src="media-bookkeeping-hero.webp" alt="Hands recording figures in a notebook beside a calculator and laptop" width="1260" height="1039" fetchpriority="high"></div>
+    <div class="home-copy">
+      <p class="eyebrow">Bookkeeping &amp; business admin</p>
+      <h1 id="home-title"><span class="title-line"><span>Your books.</span></span> <span class="title-line"><em>In good hands.</em></span></h1>
+      <p class="lede">I’m Jo. I help sole traders and small businesses catch up on the paperwork and keep their records in order.</p>
+      <div class="actions"><a class="button button-accent" href="contact.html?mode=book#enquiry">Book a free call<span class="arrow" aria-hidden="true">↗</span></a><a class="text-link" href="#services">Explore services <span aria-hidden="true">↓</span></a></div>
+    </div>
+    <div class="hero-notes">
+      <a class="hero-person" href="about.html"><img src="media-jo-richardson.webp" alt="" width="720" height="698"><span><strong>Jo Richardson</strong><small>Meet the founder</small></span><span class="arrow" aria-hidden="true">↗</span></a>
+      <p class="home-location"><span class="location-dot"></span>Bridgwater, Somerset <span aria-hidden="true">/</span> UK-wide support</p>
+    </div>
+  </div></section>
+  <section class="portfolio" id="services" aria-labelledby="home-services-title"><div class="wrap portfolio-inner">
+    <div class="section-lead"><div><p class="eyebrow">Services in practice</p><h2 id="home-services-title">Off your desk.<br><em>Off your mind.</em></h2></div><p>From the receipts you’ve been putting off to the invoices you send every week, choose where you’d like a hand.</p></div>
+    <div class="case-grid"><a class="case-tile case-catch-up" href="contact.html?mode=enquiry&amp;service=catch-up#enquiry" aria-labelledby="case-catch-up-title" data-reveal><div class="case-art" aria-hidden="true"><div class="case-art-inner"><div class="document document-under"></div><div class="document document-back"></div><div class="document document-main"><span class="document-label">Records to review</span><strong>Catch-up checklist</strong><span class="document-line">Receipts <span>✓</span></span><span class="document-line">Transactions <span>✓</span></span><span class="document-line">Items to check <span>→</span></span></div></div></div><div class="case-copy"><div><h3 id="case-catch-up-title">One-off bookkeeping catch-up</h3><p>A drawer of receipts, months of unmatched payments, and no idea where to start? We’ll work through the backlog together.</p><span class="case-action">Enquire about a catch-up <span class="arrow" aria-hidden="true">↗</span></span></div></div></a><a class="case-tile case-ongoing" href="services.html#ongoing" aria-labelledby="case-ongoing-title" data-reveal><div class="case-art" aria-hidden="true"><div class="case-art-inner"><div class="ledger"><span class="document-label">Monthly records</span><strong>The books</strong><span class="ledger-headers"><span>Income</span><span>Expenses</span></span><span class="ledger-grid"></span></div></div></div><div class="case-copy"><div><h3 id="case-ongoing-title">Ongoing bookkeeping</h3><p>Regular help with income, expenses and bank reconciliations.</p><span class="case-action">See what’s included <span class="arrow" aria-hidden="true">↗</span></span></div></div></a><a class="case-tile case-admin" href="services.html#admin" aria-labelledby="case-admin-title" data-reveal><div class="case-art" aria-hidden="true"><div class="case-art-inner"><div class="admin-paper"><span class="document-label">Invoice follow-up</span><strong>What’s due?</strong><span class="document-line">Check payment <span>—</span></span><span class="document-line">Send a reminder <span>↗</span></span></div></div></div><div class="case-copy"><div><h3 id="case-admin-title">Business admin support</h3><p>Practical help with invoices, documents, inboxes and diaries.</p><span class="case-action">See what’s included <span class="arrow" aria-hidden="true">↗</span></span></div></div></a></div>
+    <a class="text-link portfolio-link" href="services.html">See all service details <span aria-hidden="true">→</span></a>
+  </div></section>
+  <section class="wrap home-process" id="about" aria-labelledby="home-process-title">
+    <div class="process-lead"><p class="eyebrow">The discovery call</p><h2 id="home-process-title">Let’s talk it through.</h2><p>A rough idea of what you need is enough for the first call.</p><a class="text-link" href="about.html#first-call">See the first-call checklist <span aria-hidden="true">→</span></a></div>
+    <ol class="steps"><li><div><h3>Tell me where you’re at</h3><p>We’ll talk about your business, the records or systems you use, and what’s taking up too much time.</p></div></li><li><div><h3>Work out what would help</h3><p>We’ll decide whether a one-off job or regular support would be more useful.</p></div></li><li><div><h3>Agree a next step</h3><p>If it looks like a good fit, I can explain what I’d need to get started and put together a quote.</p></div></li></ol>
+  </section>
+  <section class="journal" aria-labelledby="journal-title"><div class="wrap journal-inner"><div class="bulletin-art" aria-hidden="true"><div class="bulletin-sheet"><span>The Olive Grove</span><strong>Bulletin</strong><div class="bulletin-columns"><span></span><span></span></div></div></div><div><p class="eyebrow">The Olive Grove Bulletin</p><h2 id="journal-title">Small habits that make the books easier.</h2><ul><li><strong>Separate business spending.</strong> A dedicated account makes business payments easier to spot.</li><li><strong>Keep receipts as you go.</strong> A quick photo and a dated folder can spare you the search later.</li></ul><a class="text-link" href="the-olive-grove-bulletin.html">Read the Bulletin <span class="arrow" aria-hidden="true">↗</span></a></div></div></section>
+  <section class="closing-call" aria-labelledby="closing-title"><div class="wrap closing-inner"><div><h2 id="closing-title">Have something in mind?</h2><p>Tell me where you’d like a hand and we can take it from there.</p><a class="button button-light" href="contact.html?mode=book#enquiry">Book a free call<span class="arrow" aria-hidden="true">↗</span></a></div><figure class="call-portrait"><img src="media-jo-richardson.webp" alt="" width="720" height="698" loading="lazy"><figcaption><span>You’ll speak with</span><strong>Jo Richardson</strong><small>Founder, Olive Grove Business Support</small></figcaption></figure></div></section></main>
+  <footer class="footer"><div class="wrap footer-main"><a class="brand" href="index.html" aria-label="Olive Grove Business Support home"><img src="media-olive-mark.webp" alt="" width="50" height="50"><span><span class="brand-name">Olive Grove</span><span class="brand-detail">Business Support</span></span></a><nav class="footer-nav" aria-label="Footer navigation"><a href="index.html">Home</a><a href="services.html">Services</a><a href="about.html">About</a><a href="the-olive-grove-bulletin.html">Bulletin</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav><p>Based in Bridgwater, Somerset<br>Working remotely across the UK</p></div><div class="wrap footer-note">Website concept for Olive Grove Business Support. Enquiries and bookings are simulated.<br>Design &amp; Developed by <a href="https://arbazkhan.space/" style="text-decoration: underline">Arbaz Khan</a></div></footer>
+</body>
 </html>
