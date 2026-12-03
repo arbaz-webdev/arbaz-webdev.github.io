@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en-GB">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Olive Grove · Website Preview</title>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#20271c;color:#20271c;font:1rem/1.55 system-ui,sans-serif}
+main{max-width:28rem;margin:1rem;padding:clamp(1.5rem,6vw,3rem);background:#f4f0e5}
+h1{font:normal 2.45rem/1.05 Georgia,serif;margin:0 0 1.2rem}
+a{display:inline-block;border-radius:2rem;padding:.65rem 1.2rem;background:#4d5b3a;color:white}
+</style>
+<main>
+ <h1>Olive Grove preview</h1>
+ <p>The full site is still under construction. In the meantime, you can explore the preview with the password <strong>123@Pass</strong>.</p>
+ <a href="https://olive-grove-review.airesearchlabagi.chatgpt.site/services.html">Open preview</a>
+</main>
+<script>
+const upstream = new URL(document.querySelector('main a').href);
+upstream.search = location.search;
+upstream.hash = location.hash;
+location.replace(upstream.href);
+</script>
+</html>
