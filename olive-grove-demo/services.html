@@ -53,6 +53,10 @@ html[data-review-locked] #demo-lock {
 #demo-lock input { width:100%; border:1px solid #a5ae91; padding:10px 12px; border-radius:5px; background:#fffdf6; color:var(--review-olive); }
 #demo-lock button { width:fit-content; padding:10px 22px; margin-top:6px; border:1px solid var(--review-olive); border-radius:999px; background:var(--review-olive); color:var(--review-light); font-weight:650; cursor:pointer; }
 #demo-lock button:hover { background:var(--review-moss); }
+#demo-lock .review-copy-group { display:inline-flex; align-items:center; gap:8px; white-space:nowrap; }
+#demo-lock #review-copy { min-height:32px; padding:3px 10px; margin:0; border-color:var(--review-moss); background:transparent; color:var(--review-moss); font-size:.8rem; }
+#demo-lock #review-copy:hover { background:var(--review-light); color:var(--review-olive); }
+#demo-lock .review-copy-feedback { display:block; color:var(--review-moss); font-size:.85rem; }
 #demo-lock :focus-visible { outline:2px solid #7c563b; outline-offset:3px; }
 #demo-lock .review-error { color:#853d2e; margin:5px 0 0; font-size:.92rem; }
 @media (max-width:640px) {
@@ -62,7 +66,7 @@ html[data-review-locked] #demo-lock {
   #demo-lock .review-brand strong { font-size:1.63rem; }
 }
 </style>
-<script defer src="review.js"></script>
+<script defer src="review.js?v=copy-password"></script>
 </head>
 <body id="top" class="page-services">
   <section id="demo-lock" aria-label="Olive Grove website preview">
@@ -71,7 +75,7 @@ html[data-review-locked] #demo-lock {
       <div class="review-content">
         <p class="review-eyebrow">Olive Grove website</p>
         <h1>A private <em>preview.</em></h1>
-        <p>The full site is still under construction. In the meantime, you can explore the preview with the password <strong data-review-password>123@Pass</strong></p>
+        <p>The full site is still under construction. In the meantime, you can explore the preview with the password <span class="review-copy-group"><strong data-review-password>123@Pass</strong><button type="button" id="review-copy" aria-label="Copy preview password" hidden>Copy</button></span><span class="review-copy-feedback" id="review-copy-feedback" role="status"></span></p>
         <form id="review-form">
           <label for="review-password">Preview password</label>
           <input id="review-password" type="password" required maxlength="120" autocomplete="current-password">
